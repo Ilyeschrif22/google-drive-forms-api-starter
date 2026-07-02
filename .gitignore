@@ -1,0 +1,6 @@
+# Virtual environment
+venv/
+
+# Credentials and tokens
+credentials.json
+token.json
