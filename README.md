@@ -28,10 +28,21 @@ cd forms-project
 ```
 
 ### 2. Create virtual environment
-```python3 -m venv venv```
+```bash 
+python3 -m venv venv
+```
 
 ### 3. Activate virtual environment (Linux)
-```source venv/bin/activate```
+```bash
+source venv/bin/activate
+```
 
 ### 5. Install dependencies
-```pip install google-auth google-auth-oauthlib google-api-python-client```
+```bash
+pip install google-auth google-auth-oauthlib google-api-python-client
+```
+
+### 6. Run the project
+```bash
+python3 main.py
+```
