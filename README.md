@@ -1,33 +1,37 @@
-# Forms Project
+# Google Forms Data Extractor (Drive + Forms API)
+
+This project uses Google APIs to:
+- List Google Forms from Google Drive
+- Read form structure (questions) using Google Forms API
+- Extract form responses using linked Google Sheets
+- Export all data into structured JSON
+
+
+
+## Features
+
+- List all Google Forms in Google Drive
+- Extract form metadata (title, ID, timestamps)
+- Read form questions automatically
+- Fetch form responses from linked Google Sheets
+- Export results into JSON format
+
+
 
 ## Setup Instructions
 
-### Activate Virtual Environment (Linux)
-
-To activate the Python virtual environment on Linux, run:
+### 1. Clone the project
 
 ```bash
-source venv/bin/activate
+git clone <repo-url>
+cd forms-project
 ```
 
-### Run the Project
+### 2. Create virtual environment
+```python3 -m venv venv```
 
-Once the virtual environment is activated, run:
+### 3. Activate virtual environment (Linux)
+```source venv/bin/activate```
 
-```bash
-python main.py
-```
-
-### Deactivate Virtual Environment
-
-When you're done, deactivate the virtual environment with:
-
-```bash
-deactivate
-```
-
-## Notes
-
-- Make sure you have Python installed on your system
-- The `credentials.json` and `token.json` files are required for authentication but are excluded from version control (see `.gitignore`)
-- The virtual environment folder (`venv/`) is also excluded from version control
+### 5. Install dependencies
+```pip install google-auth google-auth-oauthlib google-api-python-client```
